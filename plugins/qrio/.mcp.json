@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qrio": {
+      "type": "http",
+      "url": "https://learning-engine.qrio.ai/mcp"
+    }
+  }
+}

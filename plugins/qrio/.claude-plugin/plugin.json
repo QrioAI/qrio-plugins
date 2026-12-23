@@ -1,0 +1,13 @@
+{
+  "name": "qrio",
+  "displayName": "Qrio 學習引擎",
+  "version": "0.2.1",
+  "description": "在 Claude 裡和 AI 一起備課（單元、任務、學習目標 SWBAT、題目與成功準則 CFS），過程中請 Qrio 檢查與建議，透過 Qrio 連線存進 Qrio Learning Engine；學生作答與證據判讀在 Qrio 網站上進行。",
+  "author": {
+    "name": "Qrio",
+    "url": "https://qrio.ai"
+  },
+  "homepage": "https://qrio.ai",
+  "license": "UNLICENSED",
+  "keywords": ["education", "teacher", "lesson-planning", "qrio"]
+}

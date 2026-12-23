@@ -1,0 +1,15 @@
+{
+  "name": "qrio",
+  "description": "Qrio 的 Claude plugins：讓老師在 Claude 裡備課，並連到 Qrio Learning Engine。",
+  "owner": {
+    "name": "Qrio",
+    "url": "https://qrio.ai"
+  },
+  "plugins": [
+    {
+      "name": "qrio",
+      "source": "./plugins/qrio",
+      "description": "在 Claude 裡備課（SWBAT、活動、CFS），存進 Qrio Learning Engine。"
+    }
+  ]
+}
