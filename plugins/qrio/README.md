@@ -1,4 +1,8 @@
-# Qrio 學習引擎（Claude plugin）
+# Qrio（Claude plugin）
+
+從一節課到一整個專題，幫老師從設計素養導向評量開始，即時看懂每份作答背後的思考脈絡，並給予差異化的支援。
+
+See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time.
 
 讓老師在 Claude 裡和 AI 一起備課，並把備課存進 Qrio Learning Engine。
 

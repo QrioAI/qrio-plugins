@@ -13,7 +13,7 @@ Qrio 的工具（`whoami`、`list_my_units` 等）來自這個 plugin 的 Qrio �
    - 成功：用一句話告訴老師目前以誰的身分連線、屬於哪個組織，然後回到老師原本要做的事。不要貼出整段回傳資料。
    - `role` 不是 `teacher` 或 `admin`：照理不會發生（只有老師能授權）。請老師回 Qrio 網站確認登入的帳號，必要時在連線設定裡中斷連線再重連一次。
 2. **看不到 Qrio 工具，或工具回授權錯誤**：老師還沒連線，或連線過期。依老師用的介面說明：
-   - **claude.ai 網頁、桌面 app、手機 app**：到「Customize（自訂）> Plugins」打開「Qrio 學習引擎」，在 **Connectors** 分頁按「連線」。也可以在「Customize > Connectors」找到 Qrio 連線。
+   - **claude.ai 網頁、桌面 app、手機 app**：到「Customize（自訂）> Plugins」打開「Qrio」，在 **Connectors** 分頁按「連線」。也可以在「Customize > Connectors」找到 Qrio 連線。
    - **Claude Code**：輸入 `/mcp`，選 `qrio`，選登入。
    接著會打開 Qrio 的頁面：
    - 還沒有 Qrio 帳號可以在那頁註冊；已有帳號就登入。

@@ -4,7 +4,7 @@ Qrio 的 Claude plugin 市集。
 
 | Plugin | 說明 |
 |---|---|
-| [Qrio 學習引擎](plugins/qrio/README.md)（`qrio`） | 在 Claude 裡備課，存進 Qrio Learning Engine |
+| [Qrio](plugins/qrio/README.md)（`qrio`） | 從一節課到一整個專題，幫老師從設計素養導向評量開始，即時看懂每份作答背後的思考脈絡，並給予差異化的支援。<br>See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time. |
 
 ## 安裝
 
@@ -12,7 +12,7 @@ Qrio 的 Claude plugin 市集。
 
 1. 到「Customize（自訂）> Plugins」，選擇新增市集（Add marketplace）。
 2. 貼上 `https://github.com/QrioAI/qrio-plugins`，等待同步。
-3. 安裝「Qrio 學習引擎」。
+3. 安裝「Qrio」。
 4. 打開這個 plugin 的 **Connectors** 分頁，按「連線」，用 Qrio 帳號登入並按「同意」。
 
 只有已開通的老師帳號能授權；還沒開通請聯絡 Qrio 團隊。
