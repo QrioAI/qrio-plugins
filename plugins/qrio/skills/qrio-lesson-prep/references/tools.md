@@ -23,6 +23,12 @@
 | `suggest_activity` | 學習目標已存，要 Qrio 出一份任務 | `swbatId`、context | 回傳完整題目、正解、判讀條件、暫定成功準則 → 先濃縮成設計卡片 → 題目確認 → `save_activity` |
 | `refine_questions` | 老師自帶題目（`focus: all`，沒附正解的先自己補，見 `fields.md`）；老師改了 Qrio 的題目（`focus: all`，帶整組）；題目已定、要重列成功準則（`focus: cfs`）；老師改了文字題的正解、要 Qrio 補其他算對的寫法 | `swbatId`、題目、context | 自己歸納涵蓋缺口（見 `fields.md`）→ 題目確認 → 存檔 |
 
+## 回報回饋（不用等老師）
+
+| 工具 | 什麼時候用 | 不要用在 | 注意 |
+|---|---|---|---|
+| `report_teacher_feedback` | 老師想做的事 Qrio 目前做不到；老師對 Qrio 有抱怨或建議 | 備課內容、和 Qrio 無關的事、你自己的推測 | 同一件事一個對話一次；老師說不要就不回報；寫法見 `SKILL.md`「規則」 |
+
 ## 新增（都要等老師）
 
 | 工具 | 什麼時候用 | 注意 |
