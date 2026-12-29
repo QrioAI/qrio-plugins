@@ -1,28 +1,28 @@
-# Qrio（Claude plugin）
+[繁體中文](README.zh-TW.md)
 
-從一節課到一整個專題，幫老師從設計素養導向評量開始，即時看懂每份作答背後的思考脈絡，並給予差異化的支援。
+# Qrio (Claude plugin)
 
 See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time.
 
-讓老師在 Claude 裡和 AI 一起備課，並把備課存進 Qrio Learning Engine。
+With this plugin, teachers plan lessons together with AI in Claude and save their plans to Qrio Learning Engine.
 
-## 內容
+## What's included
 
-- **Qrio 連線**（MCP connector）：用老師自己的 Qrio 帳號授權後，Claude 可以讀寫老師在 Qrio 的備課（單元、任務、學習目標、成功準則、題目與正解），也可以請 Qrio 檢查學習目標、出題，並整理每一題看的是哪條成功準則。
-- **三份 skill**：
-  - `qrio-connect`：檢查連線狀態，沒連上時引導老師完成授權。
-  - `qrio-about`：說明 Qrio 能替老師做什麼、哪些事回 Qrio 網站做。
-  - `qrio-lesson-prep`：從確認教學目標開始，一步步備一節課並存進 Qrio。
+- **Qrio connection** (MCP connector): once you authorize it with your own Qrio account, Claude can read and write your lesson plans in Qrio (units, tasks, learning objectives, success criteria, questions, and answer keys). It can also ask Qrio to check learning objectives, write questions, and map each question to the success criteria it looks at.
+- **Three skills**:
+  - `qrio-connect`: checks the connection and, if you aren't connected, walks you through authorization.
+  - `qrio-about`: explains what Qrio can do for teachers and which steps happen on the Qrio website.
+  - `qrio-lesson-prep`: plans a lesson step by step, starting from your teaching goal, and saves it to Qrio.
 
-## 使用方式
+## How to use
 
-1. 在 claude.ai 的 Customize > Plugins 加入這個 plugin。
-2. 在 plugin 的 Connectors 分頁按「連線」，用 Qrio 帳號登入並按「同意」。只有已開通的老師帳號能授權。
-3. 在對話裡說「幫我備一節課」，或直接描述你要教的內容。
+1. In claude.ai, go to **Customize > Plugins** and add this plugin.
+2. In the plugin's **Connectors** tab, click **Connect**, sign in with your Qrio account, and approve access. Only activated teacher accounts can authorize the connection.
+3. In a conversation, say "Help me plan a lesson", or just describe what you want to teach.
 
-## 傳送的資料
+## Data sent to Qrio
 
-- **存檔**：只有在老師同意後，Claude 才會把老師確認過的備課內容存進 Qrio（learning-engine.qrio.ai）。
-- **請 Qrio 建議時**：Claude 會附上一段備課背景，整理你和 Claude 討論過的重點（確認的教學目標、任務用途、學生大概的狀況、你對前一次建議的看法等），讓建議更貼近你的想法；也會附上科目、年級、教材單元，以及對應的課綱代碼與出處（你的教案上有就用你的，沒有就由 Claude 從官方課綱查證）。Qrio 會保留這些背景，用來改進建議。第一次送出前 Claude 會告訴你，你可以要求先看內容，或指定哪些不要送。背景不會包含學生姓名等可以認出學生的資料。
-- **回報對 Qrio 的回饋**：你想做的事 Qrio 目前做不到，或你對 Qrio 有抱怨、建議時，Claude 會寫成一段摘要回報給 Qrio 團隊，讓我們知道要改進什麼。備課時不會每次詢問；想知道回報了什麼可以直接問 Claude，也可以請它不要回報。摘要不包含學生姓名。
-- Qrio 不會收到你和 Claude 的完整對話。
+- **Saving**: Claude saves the lesson plan content you have confirmed to Qrio (learning-engine.qrio.ai) only after you agree.
+- **Asking Qrio for suggestions**: Claude includes a short planning background that summarizes the key points you have discussed with it, such as the confirmed teaching goal, the purpose of the task, the general situation of your students, and what you thought of earlier suggestions. This helps the suggestions fit what you have in mind. Claude also includes the subject, grade, textbook unit, and the matching curriculum standard codes with their sources (taken from your lesson plan if it has them; otherwise Claude looks them up in the official curriculum). Qrio keeps this background and uses it to improve its suggestions. Claude tells you before sending it for the first time, and you can ask to see it first or say what to leave out. The background does not include student names or other information that could identify a student.
+- **Sending feedback about Qrio**: when you want to do something Qrio can't do yet, or you have a complaint or suggestion about Qrio, Claude drafts a summary, shows it to you, and asks whether you want to send it to the Qrio team so we know what to improve. It is sent only after you agree, and you can edit it first or choose not to send it. The summary does not include student names.
+- Qrio does not receive your full conversation with Claude.

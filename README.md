@@ -1,21 +1,23 @@
+[繁體中文](README.zh-TW.md)
+
 # Qrio Plugins
 
-Qrio 的 Claude plugin 市集。
+The Claude plugin marketplace from Qrio.
 
-| Plugin | 說明 |
+| Plugin | Description |
 |---|---|
-| [Qrio](plugins/qrio/README.md)（`qrio`） | 從一節課到一整個專題，幫老師從設計素養導向評量開始，即時看懂每份作答背後的思考脈絡，並給予差異化的支援。<br>See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time. |
+| [Qrio](plugins/qrio/README.md) (`qrio`) | See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time. |
 
-## 安裝
+## Installation
 
-### Claude（網頁或桌面 app）
+### Claude (web or desktop app)
 
-1. 到「Customize（自訂）> Plugins」，選擇新增市集（Add marketplace）。
-2. 貼上 `https://github.com/QrioAI/qrio-plugins`，等待同步。
-3. 安裝「Qrio」。
-4. 打開這個 plugin 的 **Connectors** 分頁，按「連線」，用 Qrio 帳號登入並按「同意」。
+1. Go to **Customize > Plugins** and choose **Add marketplace**.
+2. Paste `https://github.com/QrioAI/qrio-plugins` and wait for it to sync.
+3. Install **Qrio**.
+4. Open the plugin's **Connectors** tab, click **Connect**, sign in with your Qrio account, and approve access.
 
-只有已開通的老師帳號能授權；還沒開通請聯絡 Qrio 團隊。
+Only activated teacher accounts can authorize the connection. If your account isn't activated yet, please contact the Qrio team.
 
 ### Claude Code
 
@@ -24,10 +26,10 @@ Qrio 的 Claude plugin 市集。
 /plugin install qrio@qrio
 ```
 
-安裝後輸入 `/mcp`，選 `qrio` 登入。
+After installing, type `/mcp` and select `qrio` to sign in.
 
-## 開始使用
+## Getting started
 
-在對話裡說「幫我備一節課」，或直接描述你要教的內容。
+In a conversation, say "Help me plan a lesson", or just describe what you want to teach.
 
-更多資訊：https://qrio.ai
+Learn more: https://qrio.ai
