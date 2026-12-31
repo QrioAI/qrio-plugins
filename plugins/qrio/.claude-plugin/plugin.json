@@ -1,7 +1,7 @@
 {
   "name": "qrio",
   "displayName": "Qrio",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "icon": "./icon.png",
   "description": "Design learning tasks that make student thinking visible, from quick exit tickets to project-based learning (PBL), then see what each student understands and what to teach next.",
   "author": {
