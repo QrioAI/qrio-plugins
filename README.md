@@ -6,7 +6,7 @@ The Claude plugin marketplace from Qrio.
 
 | Plugin | Description |
 |---|---|
-| [Qrio](plugins/qrio/README.md) (`qrio`) | See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time. |
+| [Qrio](plugins/qrio/README.md) (`qrio`) | Design learning tasks that make student thinking visible, from quick exit tickets to project-based learning (PBL), then see what each student understands and what to teach next. |
 
 ## Installation
 
@@ -17,7 +17,7 @@ The Claude plugin marketplace from Qrio.
 3. Install **Qrio**.
 4. Open the plugin's **Connectors** tab, click **Connect**, sign in with your Qrio account, and approve access.
 
-Only activated teacher accounts can authorize the connection. If your account isn't activated yet, please contact the Qrio team.
+Only activated teacher accounts can authorize the connection. Qrio is opening to more teachers soon: [join the waitlist](https://docs.google.com/forms/d/e/1FAIpQLScdLRIk041WCWigpXI7QNxeDH9f_NwPnPYHDK5F4wb6n5MXsA/viewform) and we'll tell you first. Teaching at a partner school? Email contact@qrio.ai to activate your account.
 
 ### Claude Code
 

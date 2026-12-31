@@ -19,7 +19,14 @@ Qrio 的工具（`whoami`、`list_my_units` 等）來自這個 plugin 的 Qrio �
    - 還沒有 Qrio 帳號可以在那頁註冊；已有帳號就登入。
    - 看到「授權 AI 連線到 Qrio」時按「同意」，就會自動回到 Claude。
    完成後請老師告訴你，你再試一次 `whoami`。
-3. **Qrio 頁面顯示「無法授權」**：代表這個帳號還沒被開通成老師。Qrio 目前採邀請制，請老師聯絡 Qrio 團隊開通，開通後重新連線即可。不要建議老師換帳號硬試。
+3. **Qrio 頁面顯示「Qrio is opening to more teachers soon.」（Qrio 即將開放給更多老師），或說帳號還沒開通**：Qrio 目前只開放給合作學校的老師。用老師的語言說下面這段（英文老師用 English，中文老師用中文），連結原樣附上；不要建議老師換帳號硬試，同一段對話只說一次。
+   - English (default):
+     "Qrio is opening to more teachers soon. Join the waitlist and we'll tell you first: https://docs.google.com/forms/d/e/1FAIpQLScdLRIk041WCWigpXI7QNxeDH9f_NwPnPYHDK5F4wb6n5MXsA/viewform
+     Teaching at a partner school? Email contact@qrio.ai to activate your account, then connect again."
+   - 中文：
+     「Qrio 即將開放給更多老師。加入候補名單，開放時第一個通知你：https://docs.google.com/forms/d/e/1FAIpQLScdLRIk041WCWigpXI7QNxeDH9f_NwPnPYHDK5F4wb6n5MXsA/viewform
+     合作學校的老師，請寫信到 contact@qrio.ai 開通帳號，開通後重新連線即可。」
+   還沒連上之前，不要說內容已經存進 Qrio（見「注意」）。
 
 ## 注意
 

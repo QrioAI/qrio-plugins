@@ -1,0 +1,73 @@
+Qrio Plugin License
+Version 1.0
+
+Copyright (c) 2026 Qrio Tech Ltd. All rights reserved.
+
+1. Definitions
+   "Plugin" means the skills, instructions, configuration files, images and
+   documentation in this folder. "Service" means the Qrio Learning Engine and
+   any other online service operated by Qrio Tech Ltd. ("Qrio").
+
+2. License
+   Qrio grants you a free, worldwide, non-exclusive, non-transferable
+   license to install, copy and run the Plugin, for yourself or within your
+   school or organization, in order to use the Service. This includes use by
+   for-profit educational organizations.
+
+3. Distribution through plugin directories
+   Operators of plugin directories and marketplaces, including Anthropic, may
+   host, scan, display and distribute unmodified copies of the Plugin so that
+   users can find and install it.
+
+4. Restrictions
+   Except as Section 2 or 3 allows, or as applicable law permits regardless
+   of this license, you may not, without Qrio's prior written permission:
+   (a) distribute, sell, rent or sublicense the Plugin;
+   (b) publish or distribute modified versions of the Plugin;
+   (c) copy, adapt or incorporate the Plugin, or any substantial portion of
+       its content, into any software, plugin, prompt, set of model
+       instructions or service that you offer or make available to others
+       outside your school or organization, where that software or service
+       provides functions substantially similar to the Service, such as
+       designing learning tasks from teaching goals, writing success
+       criteria, or interpreting student work for teachers; or
+   (d) remove copyright or license notices.
+   You may modify the Plugin for your own internal use with the Service.
+
+   Section 4(c) does not restrict you from:
+   (i)   using the Plugin together with other tools or services;
+   (ii)  using, sharing or selling the lesson plans, questions and other
+         materials you create with the Plugin; or
+   (iii) using general teaching methods, ideas or concepts described in the
+         Plugin. This license covers the Plugin's content, not those methods,
+         ideas or concepts.
+
+5. Your content
+   Qrio claims no ownership under this license of the lesson plans, questions
+   or other materials you create with the Plugin. Content stored in the
+   Service is governed by the terms and privacy policy of the Service.
+
+6. The Service and trademarks
+   This license does not grant access to the Service, which requires an
+   account and is subject to its own terms. It grants no rights to the Qrio
+   name, logo or other trademarks, except as needed to identify the Plugin
+   under Section 3.
+
+7. Termination
+   This license ends automatically if you breach it and do not correct the
+   breach within 30 days after notice. When it ends, you must stop using the
+   Plugin and delete your copies. Sections 4 to 9 survive termination.
+
+8. No warranty; limitation of liability
+   THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, QRIO IS NOT LIABLE FOR
+   ANY INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE
+   PLUGIN. AI-generated output may contain errors; review it before use.
+
+9. Governing law
+   This license is governed by the laws of Taiwan. The courts of Taiwan have
+   jurisdiction over disputes arising from it, unless mandatory law provides
+   otherwise.
+
+Contact: contact@qrio.ai

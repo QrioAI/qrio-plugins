@@ -2,7 +2,9 @@
 
 # Qrio (Claude plugin)
 
-See how each student is thinking as they work, from a single lesson to a full project, and give each one the support they need in time.
+Design learning tasks that make student thinking visible, from quick exit tickets to project-based learning (PBL), then see what each student understands and what to teach next.
+
+A right answer can hide a guess, and an open-ended project has no answer key at all. Qrio helps teachers turn any teaching idea into a learning task that makes student thinking visible, then see what each student understands and what to teach next. Use it for formative assessment such as entry tickets, exit tickets and quick checks for understanding, for worksheets, and for the inquiry-based, problem-based and project-based learning (PBL) that is hardest to plan, run and assess.
 
 With this plugin, teachers plan lessons together with AI in Claude and save their plans to Qrio Learning Engine.
 
@@ -17,7 +19,7 @@ With this plugin, teachers plan lessons together with AI in Claude and save thei
 ## How to use
 
 1. In claude.ai, go to **Customize > Plugins** and add this plugin.
-2. In the plugin's **Connectors** tab, click **Connect**, sign in with your Qrio account, and approve access. Only activated teacher accounts can authorize the connection.
+2. In the plugin's **Connectors** tab, click **Connect**, sign in with your Qrio account, and approve access. Only activated teacher accounts can authorize the connection. If yours isn't activated yet, [join the waitlist](https://docs.google.com/forms/d/e/1FAIpQLScdLRIk041WCWigpXI7QNxeDH9f_NwPnPYHDK5F4wb6n5MXsA/viewform), or email contact@qrio.ai if you teach at a partner school.
 3. In a conversation, say "Help me plan a lesson", or just describe what you want to teach.
 
 ## Data sent to Qrio
@@ -26,3 +28,9 @@ With this plugin, teachers plan lessons together with AI in Claude and save thei
 - **Asking Qrio for suggestions**: Claude includes a short planning background that summarizes the key points you have discussed with it, such as the confirmed teaching goal, the purpose of the task, the general situation of your students, and what you thought of earlier suggestions. This helps the suggestions fit what you have in mind. Claude also includes the subject, grade, textbook unit, and the matching curriculum standard codes with their sources (taken from your lesson plan if it has them; otherwise Claude looks them up in the official curriculum). Qrio keeps this background and uses it to improve its suggestions. Claude tells you before sending it for the first time, and you can ask to see it first or say what to leave out. The background does not include student names or other information that could identify a student.
 - **Sending feedback about Qrio**: when you want to do something Qrio can't do yet, or you have a complaint or suggestion about Qrio, Claude drafts a summary, shows it to you, and asks whether you want to send it to the Qrio team so we know what to improve. It is sent only after you agree, and you can edit it first or choose not to send it. The summary does not include student names.
 - Qrio does not receive your full conversation with Claude.
+
+For details, see the [Qrio Learning Engine Privacy Policy](https://learning-engine.qrio.ai/privacy).
+
+## License
+
+Qrio Plugin License 1.0. See [LICENSE](LICENSE).

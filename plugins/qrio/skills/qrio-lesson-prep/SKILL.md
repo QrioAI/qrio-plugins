@@ -1,6 +1,6 @@
 ---
 name: qrio-lesson-prep
-description: 和老師一起備一節課並存進 Qrio：確認教學目標、學習目標（SWBAT）、設計卡片、題目與成功準則，過程中請 Qrio 檢查與建議；也能從報告建立再檢核任務。Use when the teacher wants to plan or prepare a lesson, an entry ticket, worksheet or exit ticket, write learning objectives or success criteria, turn their own questions, materials, an activity idea or a project into a Qrio task, create a re-check task from a report, continue or revise a lesson plan saved in Qrio (including pasting a Qrio project link from 「在 Claude 修改」), save a plan to Qrio, or have Claude plan the whole lesson in one go (e.g. "直接排完", "全部交給你").
+description: Design a learning task that students answer and that shows their thinking, then save it to Qrio to assign to students and have responses interpreted against success criteria. Qrio checks the learning objective (SWBAT), questions and success criteria along the way. Use when the teacher wants to plan a lesson or create an entry ticket, bell ringer or do now, exit ticket, worksheet, formative assessment or check for understanding; find out what students understand or where they are stuck; plan a lesson or checkpoint in an inquiry-based, problem-based or project-based learning (PBL) unit; write learning objectives or success criteria; turn their own questions, materials, an activity idea or a project into a Qrio task; create a re-check task from a report; continue or revise a lesson plan saved in Qrio, including from a Qrio project link; save a plan to Qrio; or have Claude plan the whole lesson in one go.
 ---
 
 # 用 Qrio 備課
